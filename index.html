@@ -245,6 +245,91 @@
 <footer>
     © 2026 - Nhóm 2 Tin Học
 </footer>
+  <style>
+    .lessons-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    .lesson-card {
+      background: #ffffff;
+      border-radius: 14px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      overflow: hidden;
+      border: 1px solid #f1f5f9;
+    }
+    .lesson-title {
+      background-color: #fef3c7;
+      padding: 16px 20px;
+      font-weight: bold;
+      font-size: 16px;
+      color: #1f2937;
+    }
+    .lesson-body {
+      padding: 16px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .accordion-item {
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .accordion-btn {
+      width: 100%;
+      background: #fdfbf7;
+      border: none;
+      padding: 12px 16px;
+      text-align: left;
+      font-size: 14px;
+      font-weight: 600;
+      color: #374151;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .accordion-btn:hover, .accordion-btn.active {
+      background-color: #fde68a;
+    }
+    .accordion-btn .icon {
+      font-size: 16px;
+      color: #6b7280;
+    }
+    .accordion-content {
+      display: none;
+      padding: 14px 16px;
+      background-color: #ffffff;
+      font-size: 14px;
+      color: #4b5563;
+      border-top: 1px solid #e5e7eb;
+      line-height: 1.5;
+    }
+    @media (max-width: 768px) {
+      .lessons-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <script>
+    document.querySelectorAll('.accordion-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        this.classList.toggle('active');
+        const icon = this.querySelector('.icon');
+        const content = this.nextElementSibling;
+        if (content.style.display === 'block') {
+          content.style.display = 'none';
+          icon.textContent = '+';
+        } else {
+          content.style.display = 'block';
+          icon.textContent = '−';
+        }
+      });
+    });
+  </script>
 
 </body>
 </html>
