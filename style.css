@@ -1,0 +1,164 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #fff8ed, #f3efff);
+    color: #39334f;
+}
+
+.hero {
+    text-align: center;
+    padding: 45px 15px 35px;
+    background: linear-gradient(110deg, #f8dede, #fff2c9, #e0f3e5);
+}
+
+.brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 18px;
+    background: #51428b;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 38px;
+}
+
+h1 {
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+.brand p {
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+.welcome {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 18px;
+    background: #fffdf5;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    text-decoration: none;
+    color: #493f32;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #9577bd;
+}
+
+main {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 0 15px;
+}
+
+section {
+    margin-bottom: 45px;
+}
+
+h2 {
+    font-size: 20px;
+    border-left: 4px solid #e8b9c9;
+    padding-left: 10px;
+    margin-bottom: 20px;
+}
+
+.member-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.member {
+    background: white;
+    border: 1px solid #e8e3e9;
+    border-radius: 15px;
+    padding: 18px 8px;
+    text-align: center;
+    box-shadow: 0 5px 15px #00000008;
+    transition: 0.3s;
+}
+
+.member:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #00000015;
+}
+
+.member img {
+    width: 82px;
+    height: 82px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #eed9e6;
+}
+
+.member h3 {
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.practice-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    line-height: 2;
+}
+
+button {
+    border: none;
+    background: #65558f;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #eee9f4;
+}
+
+@media (max-width: 650px) {
+    .member-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 15px;
+        font-size: 12px;
+    }
+}
