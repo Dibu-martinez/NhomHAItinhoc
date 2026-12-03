@@ -68,176 +68,169 @@
         </div>
     </section>
 
-       <section id="practice">
+          <section id="practice" class="hybrid-practice">
       <h2>Luyện tập và vận dụng</h2>
-      <p style="color: #6b7280; margin-bottom: 20px; font-size: 14px;">Chọn từng bài, sau đó bấm vào Luyện tập hoặc Vận dụng để xem nội dung.</p>
+      <p class="practice-desc">Chọn bài học bên dưới để xem nội dung chi tiết phần Luyện tập và Vận dụng.</p>
 
-      <div class="lessons-grid">
-        <!-- Bài 1 -->
-        <div class="lesson-card">
-          <div class="lesson-title">Bài 1: Trí tuệ nhân tạo và ứng dụng</div>
-          <div class="lesson-body">
-            <div class="accordion-item">
-              <button class="accordion-btn">Luyện tập <span class="icon">+</span></button>
-              <div class="accordion-content">
-                <p>Nội dung Luyện tập Bài 1...</p>
-              </div>
-            </div>
-            <div class="accordion-item">
-              <button class="accordion-btn">Vận dụng <span class="icon">+</span></button>
-              <div class="accordion-content">
-                <p>Nội dung Vận dụng Bài 1...</p>
-              </div>
-            </div>
+      <!-- Thanh nút chọn bài nằm ngang -->
+      <div class="lesson-tabs">
+        <button class="tab-btn active" onclick="openLesson('bai1', this)">Bài 1</button>
+        <button class="tab-btn" onclick="openLesson('bai3', this)">Bài 3</button>
+        <button class="tab-btn" onclick="openLesson('bai4', this)">Bài 4</button>
+        <button class="tab-btn" onclick="openLesson('bai7', this)">Bài 7</button>
+        <button class="tab-btn" onclick="openLesson('bai8', this)">Bài 8</button>
+        <button class="tab-btn" onclick="openLesson('bai9', this)">Bài 9</button>
+        <button class="tab-btn" onclick="openLesson('bai10', this)">Bài 10</button>
+        <button class="tab-btn" onclick="openLesson('bai11', this)">Bài 11</button>
+      </div>
+
+      <!-- Khung hiển thị nội dung bài học -->
+      <div class="lesson-display-box">
+        
+        <!-- NỘI DUNG BÀI 1 -->
+        <div id="bai1" class="lesson-pane active">
+          <div class="pane-header">
+            <span class="lesson-tag">Bài 1</span>
+            <h3>Trí tuệ nhân tạo và ứng dụng</h3>
+          </div>
+          
+          <div class="sub-box">
+            <h4>LUYỆN TẬP</h4>
+            <p class="question">Câu hỏi: Những năng lực trí tuệ nào được thể hiện trong các ứng dụng dịch máy và trợ lí ảo?</p>
+            <p class="answer-label">Trả lời:</p>
+            <p>Các ứng dụng dịch máy và trợ lí ảo thể hiện nhiều năng lực của trí tuệ nhân tạo:</p>
+            <ul>
+              <li><strong>Xử lý ngôn ngữ tự nhiên (NLP):</strong> Giúp máy tính hiểu, phân tích và tạo ra ngôn ngữ tự nhiên bằng văn bản hoặc tiếng nói.</li>
+              <li><strong>Học máy (Machine Learning):</strong> Hệ thống được huấn luyện bằng dữ liệu để cải thiện khả năng dịch, hiểu ngôn ngữ và phản hồi.</li>
+              <li><strong>Phân tích ngữ cảnh:</strong> Giúp xác định ý nghĩa của từ và câu theo tình huống, hạn chế hiểu nhầm.</li>
+              <li><strong>Tính linh hoạt:</strong> Giúp hệ thống xử lý nhiều loại câu hỏi, yêu cầu và tình huống khác nhau.</li>
+              <li><strong>Tương tác người – máy:</strong> Giúp trợ lí ảo tiếp nhận yêu cầu và phản hồi thuận tiện, tự nhiên.</li>
+            </ul>
+          </div>
+
+          <div class="sub-box">
+            <h4>VẬN DỤNG</h4>
+            <p class="question">Câu hỏi Vận dụng Bài 1...</p>
+            <p class="answer-label">Trả lời:</p>
+            <p>Nội dung trả lời phần Vận dụng Bài 1 ở đây...</p>
           </div>
         </div>
 
-        <!-- Bài 3 -->
-        <div class="lesson-card">
-          <div class="lesson-title">Bài 3: Một số thiết bị mạng thông dụng</div>
-          <div class="lesson-body">
-            <div class="accordion-item">
-              <button class="accordion-btn">Luyện tập <span class="icon">+</span></button>
-              <div class="accordion-content">
-                <p>Nội dung Luyện tập Bài 3...</p>
-              </div>
-            </div>
-            <div class="accordion-item">
-              <button class="accordion-btn">Vận dụng <span class="icon">+</span></button>
-              <div class="accordion-content">
-                <p>Nội dung Vận dụng Bài 3...</p>
-              </div>
-            </div>
+        <!-- NỘI DUNG BÀI 3 -->
+        <div id="bai3" class="lesson-pane">
+          <div class="pane-header">
+            <span class="lesson-tag">Bài 3</span>
+            <h3>Một số thiết bị mạng thông dụng</h3>
+          </div>
+          <div class="sub-box">
+            <h4>LUYỆN TẬP</h4>
+            <p>Nội dung Luyện tập Bài 3...</p>
+          </div>
+          <div class="sub-box">
+            <h4>VẬN DỤNG</h4>
+            <p>Nội dung Vận dụng Bài 3...</p>
           </div>
         </div>
 
-        <!-- Bài 4 -->
-        <div class="lesson-card">
-          <div class="lesson-title">Bài 4: Giao thức mạng</div>
-          <div class="lesson-body">
-            <div class="accordion-item">
-              <button class="accordion-btn">Luyện tập <span class="icon">+</span></button>
-              <div class="accordion-content">
-                <p>Nội dung Luyện tập Bài 4...</p>
-              </div>
-            </div>
-            <div class="accordion-item">
-              <button class="accordion-btn">Vận dụng <span class="icon">+</span></button>
-              <div class="accordion-content">
-                <p>Nội dung Vận dụng Bài 4...</p>
-              </div>
-            </div>
+        <!-- NỘI DUNG BÀI 4 -->
+        <div id="bai4" class="lesson-pane">
+          <div class="pane-header">
+            <span class="lesson-tag">Bài 4</span>
+            <h3>Giao thức mạng</h3>
+          </div>
+          <div class="sub-box">
+            <h4>LUYỆN TẬP</h4>
+            <p>Nội dung Luyện tập Bài 4...</p>
+          </div>
+          <div class="sub-box">
+            <h4>VẬN DỤNG</h4>
+            <p>Nội dung Vận dụng Bài 4...</p>
           </div>
         </div>
 
-        <!-- Bài 7 -->
-        <div class="lesson-card">
-          <div class="lesson-title">Bài 7: HTML và cấu trúc trang web</div>
-          <div class="lesson-body">
-            <div class="accordion-item">
-              <button class="accordion-btn">Luyện tập <span class="icon">+</span></button>
-              <div class="accordion-content">
-                <p>Nội dung Luyện tập Bài 7...</p>
-              </div>
-            </div>
-            <div class="accordion-item">
-              <button class="accordion-btn">Vận dụng <span class="icon">+</span></button>
-              <div class="accordion-content">
-                <p>Nội dung Vận dụng Bài 7...</p>
-              </div>
-            </div>
+        <!-- NỘI DUNG BÀI 7 -->
+        <div id="bai7" class="lesson-pane">
+          <div class="pane-header">
+            <span class="lesson-tag">Bài 7</span>
+            <h3>HTML và cấu trúc trang web</h3>
+          </div>
+          <div class="sub-box">
+            <h4>LUYỆN TẬP</h4>
+            <p>Nội dung Luyện tập Bài 7...</p>
+          </div>
+          <div class="sub-box">
+            <h4>VẬN DỤNG</h4>
+            <p>Nội dung Vận dụng Bài 7...</p>
           </div>
         </div>
 
-        <!-- Bài 8 -->
-        <div class="lesson-card">
-          <div class="lesson-title">Bài 8: Định dạng văn bản</div>
-          <div class="lesson-body">
-            <div class="accordion-item">
-              <button class="accordion-btn">Luyện tập <span class="icon">+</span></button>
-              <div class="accordion-content">
-                <p>Nội dung Luyện tập Bài 8...</p>
-              </div>
-            </div>
-            <div class="accordion-item">
-              <button class="accordion-btn">Vận dụng <span class="icon">+</span></button>
-              <div class="accordion-content">
-                <p>Nội dung Vận dụng Bài 8...</p>
-              </div>
-            </div>
+        <!-- NỘI DUNG BÀI 8 -->
+        <div id="bai8" class="lesson-pane">
+          <div class="pane-header">
+            <span class="lesson-tag">Bài 8</span>
+            <h3>Định dạng văn bản</h3>
+          </div>
+          <div class="sub-box">
+            <h4>LUYỆN TẬP</h4>
+            <p>Nội dung Luyện tập Bài 8...</p>
+          </div>
+          <div class="sub-box">
+            <h4>VẬN DỤNG</h4>
+            <p>Nội dung Vận dụng Bài 8...</p>
           </div>
         </div>
 
-        <!-- Bài 9 -->
-        <div class="lesson-card">
-          <div class="lesson-title">Bài 9: Tạo danh sách, bảng</div>
-          <div class="lesson-body">
-            <div class="accordion-item">
-              <button class="accordion-btn">Luyện tập <span class="icon">+</span></button>
-              <div class="accordion-content">
-                <p>Nội dung Luyện tập Bài 9...</p>
-              </div>
-            </div>
-            <div class="accordion-item">
-              <button class="accordion-btn">Vận dụng <span class="icon">+</span></button>
-              <div class="accordion-content">
-                <p>Nội dung Vận dụng Bài 9...</p>
-              </div>
-            </div>
+        <!-- NỘI DUNG BÀI 9 -->
+        <div id="bai9" class="lesson-pane">
+          <div class="pane-header">
+            <span class="lesson-tag">Bài 9</span>
+            <h3>Tạo danh sách, bảng</h3>
+          </div>
+          <div class="sub-box">
+            <h4>LUYỆN TẬP</h4>
+            <p>Nội dung Luyện tập Bài 9...</p>
+          </div>
+          <div class="sub-box">
+            <h4>VẬN DỤNG</h4>
+            <p>Nội dung Vận dụng Bài 9...</p>
           </div>
         </div>
 
-        <!-- Bài 10 -->
-        <div class="lesson-card">
-          <div class="lesson-title">Bài 10: Tạo liên kết</div>
-          <div class="lesson-body">
-            <div class="accordion-item">
-              <button class="accordion-btn">Luyện tập 1 <span class="icon">+</span></button>
-              <div class="accordion-content">
-                <p>Nội dung Luyện tập 1 Bài 10...</p>
-              </div>
-            </div>
-            <div class="accordion-item">
-              <button class="accordion-btn">Luyện tập 2 <span class="icon">+</span></button>
-              <div class="accordion-content">
-                <p>Nội dung Luyện tập 2 Bài 10...</p>
-              </div>
-            </div>
-            <div class="accordion-item">
-              <button class="accordion-btn">Vận dụng <span class="icon">+</span></button>
-              <div class="accordion-content">
-                <p>Nội dung Vận dụng Bài 10...</p>
-              </div>
-            </div>
+        <!-- NỘI DUNG BÀI 10 -->
+        <div id="bai10" class="lesson-pane">
+          <div class="pane-header">
+            <span class="lesson-tag">Bài 10</span>
+            <h3>Tạo liên kết</h3>
+          </div>
+          <div class="sub-box">
+            <h4>LUYỆN TẬP</h4>
+            <p>Nội dung Luyện tập 1 & 2 Bài 10...</p>
+          </div>
+          <div class="sub-box">
+            <h4>VẬN DỤNG</h4>
+            <p>Nội dung Vận dụng Bài 10...</p>
           </div>
         </div>
 
-        <!-- Bài 11 -->
-        <div class="lesson-card">
-          <div class="lesson-title">Bài 11: Chèn hình ảnh và khung nội tuyến vào trang web</div>
-          <div class="lesson-body">
-            <div class="accordion-item">
-              <button class="accordion-btn">Luyện tập 1 <span class="icon">+</span></button>
-              <div class="accordion-content">
-                <p>Nội dung Luyện tập 1 Bài 11...</p>
-              </div>
-            </div>
-            <div class="accordion-item">
-              <button class="accordion-btn">Luyện tập 2 <span class="icon">+</span></button>
-              <div class="accordion-content">
-                <p>Nội dung Luyện tập 2 Bài 11...</p>
-              </div>
-            </div>
-            <div class="accordion-item">
-              <button class="accordion-btn">Vận dụng <span class="icon">+</span></button>
-              <div class="accordion-content">
-                <p>Nội dung Vận dụng Bài 11...</p>
-              </div>
-            </div>
+        <!-- NỘI DUNG BÀI 11 -->
+        <div id="bai11" class="lesson-pane">
+          <div class="pane-header">
+            <span class="lesson-tag">Bài 11</span>
+            <h3>Chèn hình ảnh và khung nội tuyến vào trang web</h3>
+          </div>
+          <div class="sub-box">
+            <h4>LUYỆN TẬP</h4>
+            <p>Nội dung Luyện tập 1 & 2 Bài 11...</p>
+          </div>
+          <div class="sub-box">
+            <h4>VẬN DỤNG</h4>
+            <p>Nội dung Vận dụng Bài 11...</p>
           </div>
         </div>
+
       </div>
     </section>
+
 
 
 </main>
@@ -245,90 +238,158 @@
 <footer>
     © 2026 - Nhóm 2 Tin Học
 </footer>
-  <style>
-    .lessons-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
+   <style>
+    /* Nền trang xanh ngọc nhạt dịu mắt */
+    body {
+      background-color: #f0fdf4 !important;
     }
-    .lesson-card {
-      background: #ffffff;
-      border-radius: 14px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
-      overflow: hidden;
-      border: 1px solid #f1f5f9;
+
+    .practice-desc {
+      color: #64748b;
+      font-size: 14px;
+      margin-bottom: 20px;
     }
-    .lesson-title {
-      background-color: #fef3c7;
-      padding: 16px 20px;
-      font-weight: bold;
-      font-size: 16px;
-      color: #1f2937;
-    }
-    .lesson-body {
-      padding: 16px 20px;
+
+    /* Hàng nút chọn bài nằm ngang */
+    .lesson-tabs {
       display: flex;
-      flex-direction: column;
+      flex-wrap: wrap;
       gap: 10px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid #d1fae5;
+      margin-bottom: 24px;
     }
-    .accordion-item {
-      border: 1px solid #e5e7eb;
-      border-radius: 10px;
-      overflow: hidden;
-    }
-    .accordion-btn {
-      width: 100%;
-      background: #fdfbf7;
-      border: none;
-      padding: 12px 16px;
-      text-align: left;
+
+    .tab-btn {
+      background-color: #ffffff;
+      color: #047857;
+      border: 1.5px solid #a7f3d0;
+      padding: 8px 18px;
+      border-radius: 8px;
       font-size: 14px;
       font-weight: 600;
-      color: #374151;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
       cursor: pointer;
-      transition: background 0.2s;
+      transition: all 0.2s ease;
     }
-    .accordion-btn:hover, .accordion-btn.active {
-      background-color: #fde68a;
+
+    .tab-btn:hover {
+      background-color: #ecfdf5;
+      border-color: #10b981;
     }
-    .accordion-btn .icon {
-      font-size: 16px;
-      color: #6b7280;
+
+    .tab-btn.active {
+      background-color: #059669;
+      color: #ffffff;
+      border-color: #059669;
+      box-shadow: 0 4px 10px rgba(5, 150, 105, 0.25);
     }
-    .accordion-content {
+
+    /* Khung nội dung bài học bên dưới */
+    .lesson-display-box {
+      background: #ffffff;
+      border: 1px solid #d1fae5;
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+    }
+
+    .lesson-pane {
       display: none;
-      padding: 14px 16px;
-      background-color: #ffffff;
-      font-size: 14px;
-      color: #4b5563;
-      border-top: 1px solid #e5e7eb;
-      line-height: 1.5;
+      animation: fadeIn 0.25s ease;
     }
-    @media (max-width: 768px) {
-      .lessons-grid {
-        grid-template-columns: 1fr;
-      }
+
+    .lesson-pane.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .pane-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 22px;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed #cbd5e1;
+    }
+
+    .lesson-tag {
+      background-color: #059669;
+      color: #ffffff;
+      font-weight: bold;
+      font-size: 13px;
+      padding: 4px 12px;
+      border-radius: 6px;
+    }
+
+    .pane-header h3 {
+      margin: 0;
+      font-size: 19px;
+      color: #0f172a;
+    }
+
+    /* Khối Luyện tập và Vận dụng bên trong */
+    .sub-box {
+      background-color: #f8fafc;
+      border-left: 4px solid #10b981;
+      border-radius: 0 10px 10px 0;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+
+    .sub-box:last-child {
+      margin-bottom: 0;
+    }
+
+    .sub-box h4 {
+      margin: 0 0 10px 0;
+      font-size: 15px;
+      color: #047857;
+      letter-spacing: 0.5px;
+    }
+
+    .sub-box .question {
+      font-weight: 600;
+      color: #065f46;
+      margin-bottom: 8px;
+    }
+
+    .sub-box .answer-label {
+      font-weight: bold;
+      color: #334155;
+      margin-bottom: 4px;
+    }
+
+    .sub-box p, .sub-box li {
+      font-size: 14.5px;
+      color: #334155;
+      line-height: 1.6;
+    }
+
+    .sub-box ul {
+      padding-left: 20px;
+      margin-top: 6px;
     }
   </style>
 
   <script>
-    document.querySelectorAll('.accordion-btn').forEach(btn => {
-      btn.addEventListener('click', function() {
-        this.classList.toggle('active');
-        const icon = this.querySelector('.icon');
-        const content = this.nextElementSibling;
-        if (content.style.display === 'block') {
-          content.style.display = 'none';
-          icon.textContent = '+';
-        } else {
-          content.style.display = 'block';
-          icon.textContent = '−';
-        }
+    function openLesson(lessonId, btnElement) {
+      // Ẩn tất cả nội dung bài cũ
+      document.querySelectorAll('.lesson-pane').forEach(pane => {
+        pane.classList.remove('active');
       });
-    });
+      // Bỏ trạng thái active ở tất cả các nút
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('active');
+      });
+
+      // Hiện bài được chọn và làm sáng nút đó
+      document.getElementById(lessonId).classList.add('active');
+      btnElement.classList.add('active');
+    }
   </script>
 
 </body>
